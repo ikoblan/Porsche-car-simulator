@@ -1,0 +1,1 @@
+{"name":"porsche-showcase","private":true,"scripts":{"setup":"npm i && npm i --prefix server && npm i --prefix client && npm run db:init --prefix server","dev":"concurrently -n api,web \"npm start --prefix server\" \"npm run dev --prefix client\""},"devDependencies":{"concurrently":"^9.0.0"}}

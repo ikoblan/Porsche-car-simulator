@@ -1,0 +1,5 @@
+@import "tailwindcss";
+html,body{background:#060607;color:#b9bcc2;font-family:'Space Grotesk',system-ui,sans-serif;font-weight:300}
+.silver{background:linear-gradient(180deg,#fff,#7d848c);-webkit-background-clip:text;color:transparent;font-weight:300}
+.hud,.tel{position:absolute;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.25em;text-transform:uppercase;padding:10px 14px;backdrop-filter:blur(20px);background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-left:1px solid #C9A96E}
+.hud{opacity:0}.hud b,.tel b{display:block;font-size:18px;color:#fff;letter-spacing:.04em;font-weight:400;margin-top:4px}
